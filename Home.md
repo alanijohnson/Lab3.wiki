@@ -1,7 +1,6 @@
 
 ### Things to do for Lab 3!
 
-* You need a new enum for eHandStrength
 * You need to add a DeckException when draw from an empty deck
 * You need to add a HandException when you try to evaluate a hand with != 5 cards.
 * The code that calls EvalHand() will have to change (to account for the joker’s unique properties).
@@ -11,6 +10,7 @@ The method should judge a passed list of Hands, returning the best Hand.  If the
 
 ***
 ### Completed
+* You need a new enum for eHandStrength
 * All the enums to handle Joker
 * New Card attribute… Wild… is a Boolean, set to false by default.  Change to true when the card is set to Wild
 * You need a new ‘Is-a’ method in Hand to evaluate 5-of-a-kind
